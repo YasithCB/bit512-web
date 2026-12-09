@@ -21,7 +21,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-slider {
+.bit512-slider {
     position: relative;
     z-index: 2;
 }
@@ -141,7 +141,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-swiper-pagination{
+.bit512-swiper-pagination{
     height: 100%;
     width: auto !important;
     position: absolute;
@@ -186,7 +186,7 @@ START: Theme Slider CSS
 
 // Slider 2
 
-.runok-slider-2{
+.bit512-slider-2{
     .slider-item{
         .overlay{
             background: #11151C;
@@ -303,7 +303,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-slider-3{
+.bit512-slider-3{
     .slider-item{
         position: relative;
         z-index: 1;
@@ -390,7 +390,7 @@ START: Theme Slider CSS
             }
         }
     }
-    .runok-swiper-pagination-2{
+    .bit512-swiper-pagination-2{
         width: 45px;
         height: 100%;
         position: absolute;
@@ -431,18 +431,18 @@ START: Theme Slider CSS
 
 
 /* Text Animation */
-.runok-animation,
-.runok-animation span {
+.bit512-animation,
+.bit512-animation span {
     animation-duration: 0.3s;
     animation-fill-mode: both;
 }
 
-.runok-animation span {
+.bit512-animation span {
     display: inline-block;
 }
 
 /* Fade Effect */
-.runok-fadeIn {
+.bit512-fadeIn {
     animation-name: asFadeIn;
 }
 
@@ -456,7 +456,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-fadeInLeft {
+.bit512-fadeInLeft {
     animation-name: asFadeInLeft;
 }
 
@@ -471,7 +471,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-fadeInRight {
+.bit512-fadeInRight {
     animation-name: asFadeInRight;
 }
 
@@ -486,7 +486,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-fadeInDown {
+.bit512-fadeInDown {
     animation-name: asFadeInTop;
 }
 
@@ -501,7 +501,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-fadeInUp {
+.bit512-fadeInUp {
     animation-name: asFadeInBottom;
 }
 
@@ -517,7 +517,7 @@ START: Theme Slider CSS
 }
 
 /* Move From Effect */
-.runok-moveFromLeft {
+.bit512-moveFromLeft {
     animation-name: asMoveFromLeft;
 }
 
@@ -532,7 +532,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-moveFromRight {
+.bit512-moveFromRight {
     animation-name: asMoveFromRight;
 }
 
@@ -547,7 +547,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-moveFromTop {
+.bit512-moveFromTop {
     animation-name: asMoveFromTop;
 }
 
@@ -562,7 +562,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-moveFromBottom {
+.bit512-moveFromBottom {
     animation-name: asMoveFromBottom;
 }
 
@@ -579,7 +579,7 @@ START: Theme Slider CSS
 
 /* Blur Effect */
 
-.runok-blurIn {
+.bit512-blurIn {
     animation-name: asBlurIn;
 }
 
@@ -590,7 +590,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-blurInLeft {
+.bit512-blurInLeft {
     animation-name: asBlurInLeft;
 }
 
@@ -602,7 +602,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-blurInRight {
+.bit512-blurInRight {
     animation-name: asBlurInRight;
 }
 
@@ -614,7 +614,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-blurInTop {
+.bit512-blurInTop {
     animation-name: asBlurInTop;
 }
 
@@ -626,7 +626,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-blurInBottom {
+.bit512-blurInBottom {
     animation-name: asBlurInBottom;
 }
 
@@ -639,7 +639,7 @@ START: Theme Slider CSS
 }
 
 /* Zoom Effect */
-.runok-zoomIn {
+.bit512-zoomIn {
     animation-name: asZoomIn;
 }
 
@@ -650,7 +650,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-zoomInLeft {
+.bit512-zoomInLeft {
     animation-name: asZoomInLeft;
 }
 
@@ -661,7 +661,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-zoomInRight {
+.bit512-zoomInRight {
     animation-name: asZoomInRight;
 }
 
@@ -672,7 +672,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-zoomInTop {
+.bit512-zoomInTop {
     animation-name: asZoomInTop;
 }
 
@@ -683,7 +683,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-zoomInBottom {
+.bit512-zoomInBottom {
     animation-name: asZoomInBottom;
 }
 
@@ -695,7 +695,7 @@ START: Theme Slider CSS
 }
 
 /* Flip Effect */
-.runok-flipInTop {
+.bit512-flipInTop {
     animation-name: asFlipInTop;
 }
 
@@ -716,7 +716,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-flipInBottom {
+.bit512-flipInBottom {
     animation-name: asFlipInBottom;
 }
 
@@ -738,7 +738,7 @@ START: Theme Slider CSS
 }
 
 /* Roll Effect */
-.runok-rollFromLeft {
+.bit512-rollFromLeft {
     animation-name: asRollFromLeft;
 }
 
@@ -749,7 +749,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rollFromRight {
+.bit512-rollFromRight {
     animation-name: asRollFromRight;
 }
 
@@ -760,7 +760,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rollFromTop {
+.bit512-rollFromTop {
     animation-name: asRollFromTop;
 }
 
@@ -771,7 +771,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rollFromBottom {
+.bit512-rollFromBottom {
     animation-name: asRollFromBottom;
 }
 
@@ -783,7 +783,7 @@ START: Theme Slider CSS
 }
 
 /* Rotate Skate Effect */
-.runok-rotateSkateInRight {
+.bit512-rotateSkateInRight {
     animation-name: asRotateSkateInRight;
 }
 
@@ -794,7 +794,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rotateSkateInLeft {
+.bit512-rotateSkateInLeft {
     animation-name: asRotateSkateInLeft;
 }
 
@@ -805,7 +805,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rotateSkateInTop {
+.bit512-rotateSkateInTop {
     animation-name: asRotateSkateInTop;
 }
 
@@ -816,7 +816,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-rotateSkateInBottom {
+.bit512-rotateSkateInBottom {
     animation-name: asRotateSkateInBottom;
 }
 
@@ -828,7 +828,7 @@ START: Theme Slider CSS
 }
 
 /* PopUp Effect */
-.runok-popUp {
+.bit512-popUp {
     animation-name: asPopUp;
 }
 
@@ -843,7 +843,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-popUpLeft {
+.bit512-popUpLeft {
     animation-name: asPopUpLeft;
 }
 
@@ -859,7 +859,7 @@ START: Theme Slider CSS
     }
 }
 
-.runok-popUpRight {
+.bit512-popUpRight {
     animation-name: asPopUpRight;
 }
 

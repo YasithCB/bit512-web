@@ -7,7 +7,7 @@
                 var $this = $(this);
                 var $animationDelay = $this.data("delay");
                 var $animationDuration = $this.data("duration");
-                var $animationType = "runok-animation " + $this.data("animation");
+                var $animationType = "bit512-animation " + $this.data("animation");
                 $this.css({
                     "animation-delay": $animationDelay,
                     "-webkit-animation-delay": $animationDelay,
@@ -35,7 +35,7 @@
                 prevEl: ".slider-arrow .slider-prev",
             },
             pagination: {
-                el: ".runok-swiper-pagination",
+                el: ".bit512-swiper-pagination",
                 clickable: true,
             },
         };
@@ -51,7 +51,7 @@
             },
         };
 
-        var swiper = new Swiper(".runok-slider-2", sliderOptions);
+        var swiper = new Swiper(".bit512-slider-2", sliderOptions);
 
 
         // Slider 1
@@ -93,7 +93,7 @@
             },
         };
 
-        var swiper2 = new Swiper(".runok-slider", slider2Options);
+        var swiper2 = new Swiper(".bit512-slider", slider2Options);
 
         // Slider 3
 
@@ -113,7 +113,7 @@
                 prevEl: ".slider-arrow .slider-prev",
             },
             pagination: {
-                el: ".runok-swiper-pagination-2",
+                el: ".bit512-swiper-pagination-2",
                 clickable: true,
                 renderBullet: function (index, className) {
                     return '<span class="' + className + '">' + (index + 1) + "</span>";
@@ -132,7 +132,7 @@
             },
         };
 
-        var swiperThree = new Swiper(".runok-slider-3", sliderOptionsTwo);
+        var swiperThree = new Swiper(".bit512-slider-3", sliderOptionsTwo);
         
     });
 

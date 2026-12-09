@@ -659,21 +659,21 @@ ul {
   }
 }
 
-.runok-team-img {
+.bit512-team-img {
   height: 676px;
   width: 100%;
 }
 @media only screen and (max-width: 992px) {
-  .runok-team-img {
+  .bit512-team-img {
     height: 550px;
   }
 }
 @media only screen and (max-width: 767px) {
-  .runok-team-img {
+  .bit512-team-img {
     height: 400px;
   }
 }
-.runok-team-img img {
+.bit512-team-img img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -26388,27 +26388,27 @@ blockquote .content .author:before {
   padding: 0 15px;
 }
 
-.runok-accordion-2 {
+.bit512-accordion-2 {
   writing-mode: vertical-rl;
   height: 700px;
 }
-.runok-accordion-2 .accordion-item {
+.bit512-accordion-2 .accordion-item {
   background-color: var(--rr-color-bg-1);
   border: none;
 }
-.runok-accordion-2 .accordion-item .accordion-button {
+.bit512-accordion-2 .accordion-item .accordion-button {
   height: 100%;
 }
-.runok-accordion-2 .accordion-item .accordion-body {
+.bit512-accordion-2 .accordion-item .accordion-body {
   background-color: var(--rr-color-bg-1);
 }
-.runok-accordion-2 .accordion-item .accordion-body .accordion-img {
+.bit512-accordion-2 .accordion-item .accordion-body .accordion-img {
   max-width: 580px;
   width: 100%;
   height: 540px;
   margin: auto;
 }
-.runok-accordion-2 .accordion-item .accordion-body .accordion-img img {
+.bit512-accordion-2 .accordion-item .accordion-body .accordion-img img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -26438,7 +26438,7 @@ START: Theme Slider CSS
   }
 }
 
-.runok-slider {
+.bit512-slider {
   position: relative;
   z-index: 2;
 }
@@ -26568,7 +26568,7 @@ START: Theme Slider CSS
   color: var(--rr-color-theme-primary);
 }
 
-.runok-swiper-pagination {
+.bit512-swiper-pagination {
   height: 100%;
   width: auto !important;
   position: absolute;
@@ -26578,16 +26578,16 @@ START: Theme Slider CSS
   z-index: 2;
 }
 @media (max-width: 1399px) {
-  .runok-swiper-pagination {
+  .bit512-swiper-pagination {
     left: 25px !important;
   }
 }
 @media (max-width: 1250px) {
-  .runok-swiper-pagination {
+  .bit512-swiper-pagination {
     display: none;
   }
 }
-.runok-swiper-pagination .swiper-pagination-bullet {
+.bit512-swiper-pagination .swiper-pagination-bullet {
   background-color: transparent;
   width: 20px;
   height: 20px;
@@ -26596,10 +26596,10 @@ START: Theme Slider CSS
   opacity: 1;
   display: block;
 }
-.runok-swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+.bit512-swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
   border: 1px solid var(--rr-color-common-white);
 }
-.runok-swiper-pagination .swiper-pagination-bullet:before {
+.bit512-swiper-pagination .swiper-pagination-bullet:before {
   content: "";
   background-color: var(--rr-color-common-white);
   width: 5px;
@@ -26611,42 +26611,42 @@ START: Theme Slider CSS
   left: 50%;
   transform: translate(-50%, -50%);
 }
-.runok-swiper-pagination .swiper-pagination-bullet:not(:last-of-type) {
+.bit512-swiper-pagination .swiper-pagination-bullet:not(:last-of-type) {
   margin-bottom: 10px;
 }
 
-.runok-slider-2 .slider-item .overlay {
+.bit512-slider-2 .slider-item .overlay {
   background: #11151C;
   mix-blend-mode: multiply;
   opacity: 0.72;
 }
-.runok-slider-2 .slider-item .slider-content {
+.bit512-slider-2 .slider-item .slider-content {
   margin-top: 180px;
   max-width: 660px;
   width: 100%;
 }
 @media (max-width: 1700px) {
-  .runok-slider-2 .slider-item .slider-content {
+  .bit512-slider-2 .slider-item .slider-content {
     margin-left: 150px;
   }
 }
 @media (max-width: 1600px) {
-  .runok-slider-2 .slider-item .slider-content {
+  .bit512-slider-2 .slider-item .slider-content {
     margin-left: 200px;
   }
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-2 .slider-item .slider-content {
+  .bit512-slider-2 .slider-item .slider-content {
     margin-top: 0;
     margin-left: 0;
   }
 }
-.runok-slider-2 .slider-item .slider-content .section-heading {
+.bit512-slider-2 .slider-item .slider-content .section-heading {
   padding-bottom: 40px;
   margin-bottom: 50px;
   position: relative;
 }
-.runok-slider-2 .slider-item .slider-content .section-heading .border-line {
+.bit512-slider-2 .slider-item .slider-content .section-heading .border-line {
   background-color: rgba(255, 255, 255, 0.3);
   width: 100%;
   height: 1px;
@@ -26654,11 +26654,11 @@ START: Theme Slider CSS
   bottom: 0;
   left: 0;
 }
-.runok-slider-2 .slider-item .slider-content .section-heading .sub-heading {
+.bit512-slider-2 .slider-item .slider-content .section-heading .sub-heading {
   color: var(--rr-color-common-white);
   padding-left: 50px;
 }
-.runok-slider-2 .slider-item .slider-content .section-heading .sub-heading:before {
+.bit512-slider-2 .slider-item .slider-content .section-heading .sub-heading:before {
   background: linear-gradient(270deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%);
   content: "";
   width: 37px;
@@ -26674,36 +26674,36 @@ START: Theme Slider CSS
   -o-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
-.runok-slider-2 .slider-item .slider-content .section-heading .section-title {
+.bit512-slider-2 .slider-item .slider-content .section-heading .section-title {
   font-size: 60px;
   margin-left: 0;
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-2 .slider-item .slider-content .section-heading .section-title {
+  .bit512-slider-2 .slider-item .slider-content .section-heading .section-title {
     font-size: 27px;
   }
 }
-.runok-slider-2 .slider-item .slider-content .slider-btn-wrap {
+.bit512-slider-2 .slider-item .slider-content .slider-btn-wrap {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   row-gap: 20px;
   column-gap: 30px;
 }
-.runok-slider-2 .slider-item .slider-content .slider-btn-wrap .slider-text-btn {
+.bit512-slider-2 .slider-item .slider-content .slider-btn-wrap .slider-text-btn {
   color: var(--rr-color-common-white);
   font-size: 16px;
   font-weight: 600;
 }
-.runok-slider-2 .slider-item .slider-content .slider-btn-wrap .slider-text-btn:hover {
+.bit512-slider-2 .slider-item .slider-content .slider-btn-wrap .slider-text-btn:hover {
   color: var(--rr-color-theme-primary);
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-2 .slider-arrow {
+  .bit512-slider-2 .slider-arrow {
     display: none;
   }
 }
-.runok-slider-2 .slider-arrow .slider-nav {
+.bit512-slider-2 .slider-arrow .slider-nav {
   background: rgba(0, 0, 0, 0.22);
   backdrop-filter: blur(3.5px);
   color: var(--rr-color-common-white);
@@ -26720,16 +26720,16 @@ START: Theme Slider CSS
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 @media (max-width: 1700px) {
-  .runok-slider-2 .slider-arrow .slider-nav {
+  .bit512-slider-2 .slider-arrow .slider-nav {
     left: 50px;
   }
 }
-.runok-slider-2 .slider-arrow .slider-nav.slider-next {
+.bit512-slider-2 .slider-arrow .slider-nav.slider-next {
   left: auto;
   right: 100px;
 }
 @media (max-width: 1700px) {
-  .runok-slider-2 .slider-arrow .slider-nav.slider-next {
+  .bit512-slider-2 .slider-arrow .slider-nav.slider-next {
     right: 50px;
   }
 }
@@ -26745,11 +26745,11 @@ START: Theme Slider CSS
   z-index: -1;
 }
 
-.runok-slider-3 .slider-item {
+.bit512-slider-3 .slider-item {
   position: relative;
   z-index: 1;
 }
-.runok-slider-3 .slider-item .slider-content-wrap {
+.bit512-slider-3 .slider-item .slider-content-wrap {
   padding: 320px 0 130px 0;
   position: inherit;
   top: 0;
@@ -26757,103 +26757,103 @@ START: Theme Slider CSS
   transform: translate(0);
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-3 .slider-item .slider-content-wrap {
+  .bit512-slider-3 .slider-item .slider-content-wrap {
     padding: 120px 0 140px 0;
   }
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .slider-item .slider-content-wrap {
+  .bit512-slider-3 .slider-item .slider-content-wrap {
     padding: 80px 0;
   }
 }
 @media (max-width: 1600px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content {
     padding-left: 150px;
   }
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content {
     padding-left: 100px;
   }
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content {
     padding-left: 0;
   }
 }
-.runok-slider-3 .slider-item .slider-content-wrap .slider-content .sub-heading {
+.bit512-slider-3 .slider-item .slider-content-wrap .slider-content .sub-heading {
   font-style: italic;
   font-size: 80px;
   font-weight: 200;
   margin-bottom: 20px;
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content .sub-heading {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .sub-heading {
     font-size: 50px;
   }
 }
-.runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
+.bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
   font-size: 120px;
   font-weight: 800;
   margin-bottom: 10px;
 }
 @media (max-width: 1600px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
     font-size: 90px;
   }
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
     font-size: 80px;
   }
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-title {
     font-size: 60px;
   }
 }
-.runok-slider-3 .slider-item .slider-content-wrap .slider-content p {
+.bit512-slider-3 .slider-item .slider-content-wrap .slider-content p {
   color: var(--rr-color-text-body);
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 60px;
 }
-.runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
+.bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
   background-color: transparent;
   border: 1px solid var(--rr-color-common-white);
   padding: 26px 30px;
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
+  .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
     padding: 20px 30px;
   }
 }
-.runok-slider-3 .slider-item .slider-right-item {
+.bit512-slider-3 .slider-item .slider-right-item {
   position: absolute;
   top: 60%;
   right: 100px;
   transform: translateY(-50%);
 }
 @media (max-width: 1600px) {
-  .runok-slider-3 .slider-item .slider-right-item {
+  .bit512-slider-3 .slider-item .slider-right-item {
     right: 0px;
   }
 }
 @media (max-width: 1199px) {
-  .runok-slider-3 .slider-item .slider-right-item {
+  .bit512-slider-3 .slider-item .slider-right-item {
     display: none;
   }
 }
-.runok-slider-3 .slider-item .slider-right-item .slider-img-wrap {
+.bit512-slider-3 .slider-item .slider-right-item .slider-img-wrap {
   max-width: 575px;
   width: 100%;
   height: 577px;
 }
-.runok-slider-3 .slider-item .slider-right-item .slider-img-wrap img {
+.bit512-slider-3 .slider-item .slider-right-item .slider-img-wrap img {
   width: 100%;
   height: 100%;
 }
-.runok-slider-3 .runok-swiper-pagination-2 {
+.bit512-slider-3 .bit512-swiper-pagination-2 {
   width: 45px;
   height: 100%;
   position: absolute;
@@ -26868,22 +26868,22 @@ START: Theme Slider CSS
   z-index: 10;
 }
 @media (max-width: 1600px) {
-  .runok-slider-3 .runok-swiper-pagination-2 {
+  .bit512-slider-3 .bit512-swiper-pagination-2 {
     left: 50px;
   }
 }
 @media only screen and (max-width: 992px) {
-  .runok-slider-3 .runok-swiper-pagination-2 {
+  .bit512-slider-3 .bit512-swiper-pagination-2 {
     top: 40%;
     left: 20px;
   }
 }
 @media only screen and (max-width: 767px) {
-  .runok-slider-3 .runok-swiper-pagination-2 {
+  .bit512-slider-3 .bit512-swiper-pagination-2 {
     display: none;
   }
 }
-.runok-slider-3 .runok-swiper-pagination-2 .swiper-pagination-bullet {
+.bit512-slider-3 .bit512-swiper-pagination-2 .swiper-pagination-bullet {
   background-color: var(--rr-color-common-white);
   color: var(--rr-color-theme-primary);
   height: 45px;
@@ -26896,24 +26896,24 @@ START: Theme Slider CSS
   border-radius: 50%;
   opacity: 1;
 }
-.runok-slider-3 .runok-swiper-pagination-2 .swiper-pagination-bullet.swiper-pagination-bullet-active {
+.bit512-slider-3 .bit512-swiper-pagination-2 .swiper-pagination-bullet.swiper-pagination-bullet-active {
   background-color: var(--rr-color-theme-primary);
   color: var(--rr-color-common-white);
 }
 
 /* Text Animation */
-.runok-animation,
-.runok-animation span {
+.bit512-animation,
+.bit512-animation span {
   animation-duration: 0.3s;
   animation-fill-mode: both;
 }
 
-.runok-animation span {
+.bit512-animation span {
   display: inline-block;
 }
 
 /* Fade Effect */
-.runok-fadeIn {
+.bit512-fadeIn {
   animation-name: asFadeIn;
 }
 
@@ -26925,7 +26925,7 @@ START: Theme Slider CSS
     opacity: 1;
   }
 }
-.runok-fadeInLeft {
+.bit512-fadeInLeft {
   animation-name: asFadeInLeft;
 }
 
@@ -26938,7 +26938,7 @@ START: Theme Slider CSS
     opacity: 1;
   }
 }
-.runok-fadeInRight {
+.bit512-fadeInRight {
   animation-name: asFadeInRight;
 }
 
@@ -26951,7 +26951,7 @@ START: Theme Slider CSS
     opacity: 1;
   }
 }
-.runok-fadeInDown {
+.bit512-fadeInDown {
   animation-name: asFadeInTop;
 }
 
@@ -26964,7 +26964,7 @@ START: Theme Slider CSS
     opacity: 1;
   }
 }
-.runok-fadeInUp {
+.bit512-fadeInUp {
   animation-name: asFadeInBottom;
 }
 
@@ -26978,7 +26978,7 @@ START: Theme Slider CSS
   }
 }
 /* Move From Effect */
-.runok-moveFromLeft {
+.bit512-moveFromLeft {
   animation-name: asMoveFromLeft;
 }
 
@@ -26991,7 +26991,7 @@ START: Theme Slider CSS
     visibility: visible;
   }
 }
-.runok-moveFromRight {
+.bit512-moveFromRight {
   animation-name: asMoveFromRight;
 }
 
@@ -27004,7 +27004,7 @@ START: Theme Slider CSS
     visibility: visible;
   }
 }
-.runok-moveFromTop {
+.bit512-moveFromTop {
   animation-name: asMoveFromTop;
 }
 
@@ -27017,7 +27017,7 @@ START: Theme Slider CSS
     visibility: visible;
   }
 }
-.runok-moveFromBottom {
+.bit512-moveFromBottom {
   animation-name: asMoveFromBottom;
 }
 
@@ -27031,7 +27031,7 @@ START: Theme Slider CSS
   }
 }
 /* Blur Effect */
-.runok-blurIn {
+.bit512-blurIn {
   animation-name: asBlurIn;
 }
 
@@ -27041,7 +27041,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-blurInLeft {
+.bit512-blurInLeft {
   animation-name: asBlurInLeft;
 }
 
@@ -27052,7 +27052,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-blurInRight {
+.bit512-blurInRight {
   animation-name: asBlurInRight;
 }
 
@@ -27063,7 +27063,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-blurInTop {
+.bit512-blurInTop {
   animation-name: asBlurInTop;
 }
 
@@ -27074,7 +27074,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-blurInBottom {
+.bit512-blurInBottom {
   animation-name: asBlurInBottom;
 }
 
@@ -27086,7 +27086,7 @@ START: Theme Slider CSS
   }
 }
 /* Zoom Effect */
-.runok-zoomIn {
+.bit512-zoomIn {
   animation-name: asZoomIn;
 }
 
@@ -27096,7 +27096,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-zoomInLeft {
+.bit512-zoomInLeft {
   animation-name: asZoomInLeft;
 }
 
@@ -27106,7 +27106,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-zoomInRight {
+.bit512-zoomInRight {
   animation-name: asZoomInRight;
 }
 
@@ -27116,7 +27116,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-zoomInTop {
+.bit512-zoomInTop {
   animation-name: asZoomInTop;
 }
 
@@ -27126,7 +27126,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-zoomInBottom {
+.bit512-zoomInBottom {
   animation-name: asZoomInBottom;
 }
 
@@ -27137,7 +27137,7 @@ START: Theme Slider CSS
   }
 }
 /* Flip Effect */
-.runok-flipInTop {
+.bit512-flipInTop {
   animation-name: asFlipInTop;
 }
 
@@ -27155,7 +27155,7 @@ START: Theme Slider CSS
     transform: perspective(600px);
   }
 }
-.runok-flipInBottom {
+.bit512-flipInBottom {
   animation-name: asFlipInBottom;
 }
 
@@ -27174,7 +27174,7 @@ START: Theme Slider CSS
   }
 }
 /* Roll Effect */
-.runok-rollFromLeft {
+.bit512-rollFromLeft {
   animation-name: asRollFromLeft;
 }
 
@@ -27184,7 +27184,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rollFromRight {
+.bit512-rollFromRight {
   animation-name: asRollFromRight;
 }
 
@@ -27194,7 +27194,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rollFromTop {
+.bit512-rollFromTop {
   animation-name: asRollFromTop;
 }
 
@@ -27204,7 +27204,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rollFromBottom {
+.bit512-rollFromBottom {
   animation-name: asRollFromBottom;
 }
 
@@ -27215,7 +27215,7 @@ START: Theme Slider CSS
   }
 }
 /* Rotate Skate Effect */
-.runok-rotateSkateInRight {
+.bit512-rotateSkateInRight {
   animation-name: asRotateSkateInRight;
 }
 
@@ -27225,7 +27225,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rotateSkateInLeft {
+.bit512-rotateSkateInLeft {
   animation-name: asRotateSkateInLeft;
 }
 
@@ -27235,7 +27235,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rotateSkateInTop {
+.bit512-rotateSkateInTop {
   animation-name: asRotateSkateInTop;
 }
 
@@ -27245,7 +27245,7 @@ START: Theme Slider CSS
     opacity: 0;
   }
 }
-.runok-rotateSkateInBottom {
+.bit512-rotateSkateInBottom {
   animation-name: asRotateSkateInBottom;
 }
 
@@ -27256,7 +27256,7 @@ START: Theme Slider CSS
   }
 }
 /* PopUp Effect */
-.runok-popUp {
+.bit512-popUp {
   animation-name: asPopUp;
 }
 
@@ -27269,7 +27269,7 @@ START: Theme Slider CSS
     visibility: visible;
   }
 }
-.runok-popUpLeft {
+.bit512-popUpLeft {
   animation-name: asPopUpLeft;
 }
 
@@ -27283,7 +27283,7 @@ START: Theme Slider CSS
     animation-timing-function: ease-in;
   }
 }
-.runok-popUpRight {
+.bit512-popUpRight {
   animation-name: asPopUpRight;
 }
 
@@ -30917,14 +30917,14 @@ START: Footer CSS
   border: none;
   background: var(--rr-color-common-white);
 }
-[data-theme=light] .runok-slider .slider-item .hero-content .bottom-title,
-[data-theme=light] .runok-slider .slider-item .hero-content .sub-title {
+[data-theme=light] .bit512-slider .slider-item .hero-content .bottom-title,
+[data-theme=light] .bit512-slider .slider-item .hero-content .sub-title {
   color: var(--rr-color-common-white);
 }
-[data-theme=light] .runok-slider .slider-item .hero-content .title {
+[data-theme=light] .bit512-slider .slider-item .hero-content .title {
   color: var(--rr-color-common-white);
 }
-[data-theme=light] .runok-slider .slider-item .hero-content .title:before {
+[data-theme=light] .bit512-slider .slider-item .hero-content .title:before {
   display: block;
 }
 [data-theme=light] .about-content-6 .section-heading {
@@ -31012,7 +31012,7 @@ START: Footer CSS
 [data-theme=light] .header-6 .primary-header.fixed {
   background-color: var(--rr-color-bg-1);
 }
-[data-theme=light] .runok-slider-2 .slider-item .slider-content .section-heading .section-title {
+[data-theme=light] .bit512-slider-2 .slider-item .slider-content .section-heading .section-title {
   color: var(--rr-color-common-white);
 }
 [data-theme=light] .process-section-3 {
@@ -31119,10 +31119,10 @@ START: Footer CSS
 [data-theme=light] .line-wrap {
   display: none;
 }
-[data-theme=light] .runok-slider-3 .slider-item .slider-content-wrap .slider-content p {
+[data-theme=light] .bit512-slider-3 .slider-item .slider-content-wrap .slider-content p {
   color: var(--rr-color-text-body-light);
 }
-[data-theme=light] .runok-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
+[data-theme=light] .bit512-slider-3 .slider-item .slider-content-wrap .slider-content .slider-btn {
   background-color: var(--rr-color-theme-primary);
 }
 [data-theme=light] .running-text.running-4 ul li {
